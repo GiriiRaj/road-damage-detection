@@ -1,0 +1,4818 @@
+[
+    {
+        "frame": 0,
+        "bbox": [
+            0,
+            456,
+            332,
+            606
+        ],
+        "area": 49800,
+        "severity": "HIGH",
+        "cluster": 0,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            733,
+            423,
+            982,
+            530
+        ],
+        "area": 26643,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            78,
+            228,
+            139,
+            307
+        ],
+        "area": 4819,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 33.28,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            547,
+            187,
+            608,
+            262
+        ],
+        "area": 4575,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 32.3,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            0,
+            133,
+            324,
+            361
+        ],
+        "area": 73872,
+        "severity": "HIGH",
+        "cluster": 4,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            0,
+            129,
+            168,
+            223
+        ],
+        "area": 15792,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            0,
+            126,
+            538,
+            381
+        ],
+        "area": 137190,
+        "severity": "HIGH",
+        "cluster": 6,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            1093,
+            81,
+            1169,
+            168
+        ],
+        "area": 6612,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            852,
+            80,
+            921,
+            150
+        ],
+        "area": 4830,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 33.32,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            148,
+            72,
+            226,
+            150
+        ],
+        "area": 6084,
+        "severity": "LOW",
+        "cluster": 9,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            311,
+            70,
+            357,
+            143
+        ],
+        "area": 3358,
+        "severity": "LOW",
+        "cluster": 10,
+        "priority_score": 27.43,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            14,
+            30,
+            64,
+            112
+        ],
+        "area": 4100,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 30.4,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            1200,
+            6,
+            1280,
+            117
+        ],
+        "area": 8880,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            384,
+            0,
+            537,
+            172
+        ],
+        "area": 26316,
+        "severity": "MEDIUM",
+        "cluster": 13,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            199,
+            0,
+            321,
+            159
+        ],
+        "area": 19398,
+        "severity": "MEDIUM",
+        "cluster": 14,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 0,
+        "bbox": [
+            8,
+            0,
+            198,
+            81
+        ],
+        "area": 15390,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            735,
+            428,
+            958,
+            524
+        ],
+        "area": 21408,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            0,
+            418,
+            419,
+            604
+        ],
+        "area": 77934,
+        "severity": "HIGH",
+        "cluster": 1,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            400,
+            373,
+            493,
+            411
+        ],
+        "area": 3534,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 28.14,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            816,
+            158,
+            960,
+            248
+        ],
+        "area": 12960,
+        "severity": "MEDIUM",
+        "cluster": 3,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            348,
+            123,
+            551,
+            283
+        ],
+        "area": 32480,
+        "severity": "MEDIUM",
+        "cluster": 4,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            440,
+            78,
+            537,
+            171
+        ],
+        "area": 9021,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            143,
+            70,
+            211,
+            144
+        ],
+        "area": 5032,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            307,
+            67,
+            355,
+            142
+        ],
+        "area": 3600,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 28.4,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            521,
+            55,
+            836,
+            309
+        ],
+        "area": 80010,
+        "severity": "HIGH",
+        "cluster": 8,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            1144,
+            35,
+            1280,
+            115
+        ],
+        "area": 10880,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            742,
+            28,
+            835,
+            120
+        ],
+        "area": 8556,
+        "severity": "LOW",
+        "cluster": 10,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            8,
+            27,
+            59,
+            110
+        ],
+        "area": 4233,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 30.93,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            0,
+            16,
+            411,
+            379
+        ],
+        "area": 149193,
+        "severity": "HIGH",
+        "cluster": 12,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            741,
+            0,
+            868,
+            60
+        ],
+        "area": 7620,
+        "severity": "LOW",
+        "cluster": 10,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            367,
+            0,
+            537,
+            121
+        ],
+        "area": 20570,
+        "severity": "MEDIUM",
+        "cluster": 13,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 1,
+        "bbox": [
+            4,
+            0,
+            195,
+            78
+        ],
+        "area": 14898,
+        "severity": "MEDIUM",
+        "cluster": 14,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            846,
+            444,
+            956,
+            524
+        ],
+        "area": 8800,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            371,
+            383,
+            454,
+            438
+        ],
+        "area": 4565,
+        "severity": "LOW",
+        "cluster": 1,
+        "priority_score": 32.26,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            145,
+            265,
+            255,
+            329
+        ],
+        "area": 7040,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            0,
+            261,
+            361,
+            416
+        ],
+        "area": 55955,
+        "severity": "HIGH",
+        "cluster": 2,
+        "priority_score": 88.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            1026,
+            244,
+            1121,
+            307
+        ],
+        "area": 5985,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            59,
+            223,
+            124,
+            306
+        ],
+        "area": 5395,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            517,
+            218,
+            704,
+            310
+        ],
+        "area": 17204,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            0,
+            196,
+            144,
+            361
+        ],
+        "area": 23760,
+        "severity": "MEDIUM",
+        "cluster": 4,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            682,
+            175,
+            829,
+            283
+        ],
+        "area": 15876,
+        "severity": "MEDIUM",
+        "cluster": 6,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            0,
+            118,
+            227,
+            220
+        ],
+        "area": 23154,
+        "severity": "MEDIUM",
+        "cluster": 7,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            133,
+            65,
+            186,
+            125
+        ],
+        "area": 3180,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 26.72,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            70,
+            45,
+            115,
+            120
+        ],
+        "area": 3375,
+        "severity": "LOW",
+        "cluster": 9,
+        "priority_score": 27.5,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            855,
+            34,
+            930,
+            146
+        ],
+        "area": 8400,
+        "severity": "LOW",
+        "cluster": 10,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            643,
+            27,
+            839,
+            222
+        ],
+        "area": 38220,
+        "severity": "MEDIUM",
+        "cluster": 11,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            1044,
+            9,
+            1076,
+            54
+        ],
+        "area": 1440,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 19.76,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            743,
+            0,
+            869,
+            56
+        ],
+        "area": 7056,
+        "severity": "LOW",
+        "cluster": 13,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            311,
+            0,
+            551,
+            282
+        ],
+        "area": 67680,
+        "severity": "HIGH",
+        "cluster": 14,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 2,
+        "bbox": [
+            135,
+            0,
+            375,
+            296
+        ],
+        "area": 71040,
+        "severity": "HIGH",
+        "cluster": 15,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            871,
+            405,
+            1072,
+            539
+        ],
+        "area": 26934,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            380,
+            314,
+            599,
+            410
+        ],
+        "area": 21024,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            380,
+            261,
+            489,
+            315
+        ],
+        "area": 5886,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            660,
+            222,
+            792,
+            287
+        ],
+        "area": 8580,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            548,
+            217,
+            607,
+            265
+        ],
+        "area": 2832,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 25.33,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            1053,
+            130,
+            1141,
+            185
+        ],
+        "area": 4840,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 33.36,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            884,
+            85,
+            939,
+            144
+        ],
+        "area": 3245,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 26.98,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            0,
+            59,
+            365,
+            493
+        ],
+        "area": 158410,
+        "severity": "HIGH",
+        "cluster": 7,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            51,
+            38,
+            98,
+            116
+        ],
+        "area": 3666,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 28.66,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            1158,
+            29,
+            1258,
+            147
+        ],
+        "area": 11800,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            659,
+            25,
+            843,
+            267
+        ],
+        "area": 44528,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            1055,
+            4,
+            1087,
+            50
+        ],
+        "area": 1472,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 19.89,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            888,
+            0,
+            938,
+            92
+        ],
+        "area": 4600,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 32.4,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            745,
+            0,
+            868,
+            54
+        ],
+        "area": 6642,
+        "severity": "LOW",
+        "cluster": 13,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            298,
+            0,
+            557,
+            288
+        ],
+        "area": 74592,
+        "severity": "HIGH",
+        "cluster": 14,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 3,
+        "bbox": [
+            152,
+            0,
+            396,
+            136
+        ],
+        "area": 33184,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            926,
+            447,
+            1080,
+            540
+        ],
+        "area": 14322,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            87,
+            422,
+            421,
+            591
+        ],
+        "area": 56446,
+        "severity": "HIGH",
+        "cluster": 1,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            798,
+            420,
+            958,
+            519
+        ],
+        "area": 15840,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            337,
+            318,
+            578,
+            442
+        ],
+        "area": 29884,
+        "severity": "MEDIUM",
+        "cluster": 3,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            329,
+            272,
+            468,
+            329
+        ],
+        "area": 7923,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            0,
+            216,
+            82,
+            309
+        ],
+        "area": 7626,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            0,
+            130,
+            79,
+            219
+        ],
+        "area": 7031,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            292,
+            107,
+            558,
+            287
+        ],
+        "area": 47880,
+        "severity": "HIGH",
+        "cluster": 7,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            435,
+            102,
+            534,
+            164
+        ],
+        "area": 6138,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            552,
+            97,
+            846,
+            342
+        ],
+        "area": 72030,
+        "severity": "HIGH",
+        "cluster": 9,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            898,
+            78,
+            948,
+            138
+        ],
+        "area": 3000,
+        "severity": "LOW",
+        "cluster": 10,
+        "priority_score": 26.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            1180,
+            71,
+            1280,
+            142
+        ],
+        "area": 7100,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            1023,
+            54,
+            1158,
+            184
+        ],
+        "area": 17550,
+        "severity": "MEDIUM",
+        "cluster": 12,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            0,
+            41,
+            322,
+            342
+        ],
+        "area": 96922,
+        "severity": "HIGH",
+        "cluster": 13,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            1207,
+            31,
+            1280,
+            112
+        ],
+        "area": 5913,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            22,
+            26,
+            73,
+            108
+        ],
+        "area": 4182,
+        "severity": "LOW",
+        "cluster": 14,
+        "priority_score": 30.73,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            748,
+            22,
+            849,
+            97
+        ],
+        "area": 7575,
+        "severity": "LOW",
+        "cluster": 15,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            1127,
+            6,
+            1156,
+            54
+        ],
+        "area": 1392,
+        "severity": "LOW",
+        "cluster": 16,
+        "priority_score": 19.57,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            289,
+            0,
+            542,
+            202
+        ],
+        "area": 51106,
+        "severity": "HIGH",
+        "cluster": 17,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 4,
+        "bbox": [
+            149,
+            0,
+            391,
+            132
+        ],
+        "area": 31944,
+        "severity": "MEDIUM",
+        "cluster": 18,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            1208,
+            670,
+            1280,
+            704
+        ],
+        "area": 2448,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 23.79,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            391,
+            400,
+            564,
+            482
+        ],
+        "area": 14186,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            613,
+            342,
+            880,
+            485
+        ],
+        "area": 38181,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            1160,
+            325,
+            1222,
+            367
+        ],
+        "area": 2604,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 24.42,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            986,
+            214,
+            1063,
+            263
+        ],
+        "area": 3773,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 37.09,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            1039,
+            209,
+            1126,
+            265
+        ],
+        "area": 4872,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 41.49,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            235,
+            177,
+            304,
+            264
+        ],
+        "area": 6003,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            306,
+            96,
+            540,
+            272
+        ],
+        "area": 41184,
+        "severity": "MEDIUM",
+        "cluster": 6,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            1152,
+            63,
+            1191,
+            113
+        ],
+        "area": 1950,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 21.8,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            910,
+            58,
+            964,
+            130
+        ],
+        "area": 3888,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 29.55,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            1043,
+            45,
+            1181,
+            182
+        ],
+        "area": 18906,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            266,
+            26,
+            355,
+            145
+        ],
+        "area": 10591,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            549,
+            18,
+            878,
+            327
+        ],
+        "area": 101661,
+        "severity": "HIGH",
+        "cluster": 11,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            127,
+            15,
+            210,
+            82
+        ],
+        "area": 5561,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            0,
+            13,
+            371,
+            348
+        ],
+        "area": 124285,
+        "severity": "HIGH",
+        "cluster": 13,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            1149,
+            0,
+            1178,
+            46
+        ],
+        "area": 1334,
+        "severity": "LOW",
+        "cluster": 14,
+        "priority_score": 19.34,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            835,
+            0,
+            1280,
+            492
+        ],
+        "area": 218940,
+        "severity": "HIGH",
+        "cluster": 4,
+        "priority_score": 92.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 5,
+        "bbox": [
+            343,
+            0,
+            551,
+            158
+        ],
+        "area": 32864,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            55,
+            435,
+            294,
+            592
+        ],
+        "area": 37523,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            860,
+            393,
+            1059,
+            504
+        ],
+        "area": 22089,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            628,
+            365,
+            974,
+            522
+        ],
+        "area": 54322,
+        "severity": "HIGH",
+        "cluster": 2,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            93,
+            265,
+            380,
+            399
+        ],
+        "area": 38458,
+        "severity": "MEDIUM",
+        "cluster": 3,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            239,
+            239,
+            349,
+            312
+        ],
+        "area": 8030,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            0,
+            219,
+            59,
+            317
+        ],
+        "area": 5782,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            550,
+            213,
+            680,
+            293
+        ],
+        "area": 10400,
+        "severity": "MEDIUM",
+        "cluster": 6,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            170,
+            120,
+            311,
+            186
+        ],
+        "area": 9306,
+        "severity": "MEDIUM",
+        "cluster": 7,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            1123,
+            119,
+            1151,
+            172
+        ],
+        "area": 1484,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 19.94,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            665,
+            95,
+            756,
+            218
+        ],
+        "area": 11193,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            433,
+            91,
+            532,
+            195
+        ],
+        "area": 10296,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            923,
+            50,
+            983,
+            124
+        ],
+        "area": 4440,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 31.76,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            681,
+            44,
+            1003,
+            309
+        ],
+        "area": 85330,
+        "severity": "HIGH",
+        "cluster": 12,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            925,
+            36,
+            1280,
+            550
+        ],
+        "area": 182470,
+        "severity": "HIGH",
+        "cluster": 13,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            29,
+            20,
+            73,
+            71
+        ],
+        "area": 2244,
+        "severity": "LOW",
+        "cluster": 14,
+        "priority_score": 22.98,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            737,
+            16,
+            869,
+            134
+        ],
+        "area": 15576,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            439,
+            0,
+            542,
+            197
+        ],
+        "area": 20291,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            316,
+            0,
+            471,
+            225
+        ],
+        "area": 34875,
+        "severity": "MEDIUM",
+        "cluster": 16,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 6,
+        "bbox": [
+            0,
+            0,
+            545,
+            351
+        ],
+        "area": 191295,
+        "severity": "HIGH",
+        "cluster": 7,
+        "priority_score": 88.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            1132,
+            650,
+            1280,
+            720
+        ],
+        "area": 10360,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            0,
+            518,
+            169,
+            605
+        ],
+        "area": 14703,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            627,
+            413,
+            805,
+            496
+        ],
+        "area": 14774,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            328,
+            413,
+            450,
+            502
+        ],
+        "area": 10858,
+        "severity": "MEDIUM",
+        "cluster": 3,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            496,
+            358,
+            603,
+            405
+        ],
+        "area": 5029,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            0,
+            296,
+            281,
+            492
+        ],
+        "area": 55076,
+        "severity": "HIGH",
+        "cluster": 5,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            119,
+            284,
+            268,
+            350
+        ],
+        "area": 9834,
+        "severity": "MEDIUM",
+        "cluster": 6,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            947,
+            258,
+            1280,
+            560
+        ],
+        "area": 100566,
+        "severity": "HIGH",
+        "cluster": 7,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            0,
+            258,
+            100,
+            326
+        ],
+        "area": 6800,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            0,
+            250,
+            226,
+            353
+        ],
+        "area": 23278,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            549,
+            220,
+            690,
+            286
+        ],
+        "area": 9306,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            1138,
+            215,
+            1280,
+            302
+        ],
+        "area": 12354,
+        "severity": "MEDIUM",
+        "cluster": 11,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            1044,
+            135,
+            1280,
+            291
+        ],
+        "area": 36816,
+        "severity": "MEDIUM",
+        "cluster": 12,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            126,
+            135,
+            252,
+            191
+        ],
+        "area": 7056,
+        "severity": "LOW",
+        "cluster": 13,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            684,
+            97,
+            760,
+            195
+        ],
+        "area": 7448,
+        "severity": "LOW",
+        "cluster": 14,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            429,
+            91,
+            529,
+            196
+        ],
+        "area": 10500,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            1093,
+            57,
+            1237,
+            183
+        ],
+        "area": 18144,
+        "severity": "MEDIUM",
+        "cluster": 16,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            1206,
+            53,
+            1238,
+            108
+        ],
+        "area": 1760,
+        "severity": "LOW",
+        "cluster": 17,
+        "priority_score": 21.04,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            947,
+            38,
+            1023,
+            125
+        ],
+        "area": 6612,
+        "severity": "LOW",
+        "cluster": 18,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            663,
+            38,
+            1024,
+            331
+        ],
+        "area": 105773,
+        "severity": "HIGH",
+        "cluster": 19,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            742,
+            16,
+            868,
+            134
+        ],
+        "area": 14868,
+        "severity": "MEDIUM",
+        "cluster": 20,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            432,
+            0,
+            550,
+            200
+        ],
+        "area": 23600,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            220,
+            0,
+            558,
+            293
+        ],
+        "area": 99034,
+        "severity": "HIGH",
+        "cluster": 21,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            226,
+            0,
+            352,
+            115
+        ],
+        "area": 14490,
+        "severity": "MEDIUM",
+        "cluster": 22,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 7,
+        "bbox": [
+            0,
+            0,
+            440,
+            293
+        ],
+        "area": 128920,
+        "severity": "HIGH",
+        "cluster": 13,
+        "priority_score": 88.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            601,
+            459,
+            686,
+            512
+        ],
+        "area": 4505,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 32.02,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            0,
+            375,
+            75,
+            494
+        ],
+        "area": 8925,
+        "severity": "LOW",
+        "cluster": 1,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            621,
+            299,
+            768,
+            359
+        ],
+        "area": 8820,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            283,
+            220,
+            338,
+            272
+        ],
+        "area": 2860,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 25.44,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            0,
+            208,
+            118,
+            342
+        ],
+        "area": 15812,
+        "severity": "MEDIUM",
+        "cluster": 4,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            552,
+            194,
+            695,
+            287
+        ],
+        "area": 13299,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            1098,
+            166,
+            1172,
+            285
+        ],
+        "area": 8806,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            142,
+            131,
+            234,
+            217
+        ],
+        "area": 7912,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            654,
+            96,
+            764,
+            229
+        ],
+        "area": 14630,
+        "severity": "MEDIUM",
+        "cluster": 8,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            424,
+            88,
+            528,
+            154
+        ],
+        "area": 6864,
+        "severity": "LOW",
+        "cluster": 9,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            1238,
+            45,
+            1271,
+            110
+        ],
+        "area": 2145,
+        "severity": "LOW",
+        "cluster": 10,
+        "priority_score": 22.58,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            189,
+            31,
+            559,
+            305
+        ],
+        "area": 101380,
+        "severity": "HIGH",
+        "cluster": 11,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            963,
+            21,
+            1021,
+            107
+        ],
+        "area": 4988,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 33.95,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            665,
+            21,
+            1280,
+            368
+        ],
+        "area": 213405,
+        "severity": "HIGH",
+        "cluster": 13,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            756,
+            14,
+            874,
+            136
+        ],
+        "area": 14396,
+        "severity": "MEDIUM",
+        "cluster": 14,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            429,
+            0,
+            543,
+            173
+        ],
+        "area": 19722,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            195,
+            0,
+            299,
+            108
+        ],
+        "area": 11232,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 8,
+        "bbox": [
+            0,
+            0,
+            286,
+            333
+        ],
+        "area": 95238,
+        "severity": "HIGH",
+        "cluster": 7,
+        "priority_score": 88.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            263,
+            220,
+            323,
+            275
+        ],
+        "area": 3300,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 27.2,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            316,
+            184,
+            559,
+            312
+        ],
+        "area": 31104,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            0,
+            171,
+            237,
+            348
+        ],
+        "area": 41949,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            163,
+            134,
+            530,
+            312
+        ],
+        "area": 65326,
+        "severity": "HIGH",
+        "cluster": 3,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            1157,
+            94,
+            1190,
+            157
+        ],
+        "area": 2079,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 22.32,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            418,
+            83,
+            525,
+            147
+        ],
+        "area": 6848,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            258,
+            52,
+            340,
+            123
+        ],
+        "area": 5822,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            925,
+            10,
+            1047,
+            93
+        ],
+        "area": 10126,
+        "severity": "MEDIUM",
+        "cluster": 7,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            1153,
+            4,
+            1186,
+            66
+        ],
+        "area": 2046,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 22.18,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            551,
+            0,
+            1280,
+            358
+        ],
+        "area": 260982,
+        "severity": "HIGH",
+        "cluster": 9,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            423,
+            0,
+            544,
+            172
+        ],
+        "area": 20812,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            159,
+            0,
+            358,
+            98
+        ],
+        "area": 19502,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 9,
+        "bbox": [
+            0,
+            0,
+            295,
+            181
+        ],
+        "area": 53395,
+        "severity": "HIGH",
+        "cluster": 11,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            1159,
+            325,
+            1280,
+            460
+        ],
+        "area": 16335,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            973,
+            295,
+            1172,
+            468
+        ],
+        "area": 34427,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            376,
+            295,
+            603,
+            386
+        ],
+        "area": 20657,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            784,
+            252,
+            1280,
+            571
+        ],
+        "area": 158224,
+        "severity": "HIGH",
+        "cluster": 3,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            0,
+            204,
+            51,
+            298
+        ],
+        "area": 4794,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 33.18,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            119,
+            199,
+            414,
+            318
+        ],
+        "area": 35105,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            138,
+            150,
+            560,
+            334
+        ],
+        "area": 77648,
+        "severity": "HIGH",
+        "cluster": 6,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            903,
+            145,
+            1118,
+            296
+        ],
+        "area": 32465,
+        "severity": "MEDIUM",
+        "cluster": 7,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            551,
+            139,
+            783,
+            286
+        ],
+        "area": 34104,
+        "severity": "MEDIUM",
+        "cluster": 8,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            418,
+            128,
+            527,
+            184
+        ],
+        "area": 6104,
+        "severity": "LOW",
+        "cluster": 9,
+        "priority_score": 42.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            793,
+            103,
+            1280,
+            452
+        ],
+        "area": 169963,
+        "severity": "HIGH",
+        "cluster": 10,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            701,
+            90,
+            771,
+            189
+        ],
+        "area": 6930,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            1062,
+            89,
+            1119,
+            133
+        ],
+        "area": 2508,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 24.03,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            411,
+            77,
+            520,
+            147
+        ],
+        "area": 7630,
+        "severity": "LOW",
+        "cluster": 9,
+        "priority_score": 42.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            1196,
+            66,
+            1280,
+            145
+        ],
+        "area": 6636,
+        "severity": "LOW",
+        "cluster": 13,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            771,
+            24,
+            867,
+            122
+        ],
+        "area": 9408,
+        "severity": "MEDIUM",
+        "cluster": 14,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            748,
+            0,
+            1280,
+            233
+        ],
+        "area": 123956,
+        "severity": "HIGH",
+        "cluster": 15,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            418,
+            0,
+            544,
+            169
+        ],
+        "area": 21294,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 62.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            244,
+            0,
+            420,
+            228
+        ],
+        "area": 40128,
+        "severity": "MEDIUM",
+        "cluster": 16,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            116,
+            0,
+            328,
+            87
+        ],
+        "area": 18444,
+        "severity": "MEDIUM",
+        "cluster": 17,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 10,
+        "bbox": [
+            0,
+            0,
+            188,
+            355
+        ],
+        "area": 66740,
+        "severity": "HIGH",
+        "cluster": 18,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            1195,
+            671,
+            1275,
+            709
+        ],
+        "area": 3040,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 26.16,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            12,
+            548,
+            152,
+            625
+        ],
+        "area": 10780,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            75,
+            453,
+            282,
+            545
+        ],
+        "area": 19044,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            0,
+            442,
+            240,
+            562
+        ],
+        "area": 28800,
+        "severity": "MEDIUM",
+        "cluster": 3,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            400,
+            408,
+            695,
+            533
+        ],
+        "area": 36875,
+        "severity": "MEDIUM",
+        "cluster": 4,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            601,
+            332,
+            970,
+            528
+        ],
+        "area": 72324,
+        "severity": "HIGH",
+        "cluster": 5,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            849,
+            274,
+            1280,
+            582
+        ],
+        "area": 132748,
+        "severity": "HIGH",
+        "cluster": 6,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            787,
+            253,
+            882,
+            340
+        ],
+        "area": 8265,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            683,
+            189,
+            773,
+            252
+        ],
+        "area": 5670,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            0,
+            181,
+            134,
+            290
+        ],
+        "area": 14606,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            1108,
+            132,
+            1280,
+            256
+        ],
+        "area": 21328,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            287,
+            130,
+            321,
+            176
+        ],
+        "area": 1564,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 24.26,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            851,
+            88,
+            1280,
+            424
+        ],
+        "area": 144144,
+        "severity": "HIGH",
+        "cluster": 12,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            402,
+            71,
+            515,
+            141
+        ],
+        "area": 7910,
+        "severity": "LOW",
+        "cluster": 13,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            246,
+            23,
+            375,
+            184
+        ],
+        "area": 20769,
+        "severity": "MEDIUM",
+        "cluster": 11,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            57,
+            12,
+            266,
+            109
+        ],
+        "area": 20273,
+        "severity": "MEDIUM",
+        "cluster": 14,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            758,
+            0,
+            1190,
+            273
+        ],
+        "area": 117936,
+        "severity": "HIGH",
+        "cluster": 15,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            848,
+            0,
+            924,
+            64
+        ],
+        "area": 4864,
+        "severity": "LOW",
+        "cluster": 16,
+        "priority_score": 33.46,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            715,
+            0,
+            892,
+            188
+        ],
+        "area": 33276,
+        "severity": "MEDIUM",
+        "cluster": 17,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            307,
+            0,
+            765,
+            313
+        ],
+        "area": 143354,
+        "severity": "HIGH",
+        "cluster": 18,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            68,
+            0,
+            408,
+            327
+        ],
+        "area": 111180,
+        "severity": "HIGH",
+        "cluster": 19,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 11,
+        "bbox": [
+            0,
+            0,
+            210,
+            183
+        ],
+        "area": 38430,
+        "severity": "MEDIUM",
+        "cluster": 20,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            1196,
+            670,
+            1267,
+            705
+        ],
+        "area": 2485,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 23.94,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            0,
+            446,
+            312,
+            594
+        ],
+        "area": 46176,
+        "severity": "HIGH",
+        "cluster": 1,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            821,
+            435,
+            957,
+            515
+        ],
+        "area": 10880,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            1177,
+            308,
+            1266,
+            355
+        ],
+        "area": 4183,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 30.73,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            968,
+            307,
+            1280,
+            579
+        ],
+        "area": 84864,
+        "severity": "HIGH",
+        "cluster": 4,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            801,
+            268,
+            1041,
+            404
+        ],
+        "area": 32640,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            751,
+            134,
+            954,
+            283
+        ],
+        "area": 30247,
+        "severity": "MEDIUM",
+        "cluster": 6,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            265,
+            124,
+            303,
+            174
+        ],
+        "area": 1900,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 21.6,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            309,
+            121,
+            379,
+            194
+        ],
+        "area": 5110,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            0,
+            107,
+            127,
+            177
+        ],
+        "area": 8890,
+        "severity": "LOW",
+        "cluster": 9,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            695,
+            85,
+            781,
+            213
+        ],
+        "area": 11008,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            971,
+            75,
+            1280,
+            307
+        ],
+        "area": 71688,
+        "severity": "HIGH",
+        "cluster": 11,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            178,
+            18,
+            340,
+            128
+        ],
+        "area": 17820,
+        "severity": "MEDIUM",
+        "cluster": 12,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            0,
+            2,
+            193,
+            104
+        ],
+        "area": 19686,
+        "severity": "MEDIUM",
+        "cluster": 13,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            942,
+            0,
+            1280,
+            197
+        ],
+        "area": 66586,
+        "severity": "HIGH",
+        "cluster": 14,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            769,
+            0,
+            896,
+            143
+        ],
+        "area": 18161,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            399,
+            0,
+            542,
+            183
+        ],
+        "area": 26169,
+        "severity": "MEDIUM",
+        "cluster": 16,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 12,
+        "bbox": [
+            322,
+            0,
+            502,
+            187
+        ],
+        "area": 33660,
+        "severity": "MEDIUM",
+        "cluster": 17,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            673,
+            329,
+            827,
+            402
+        ],
+        "area": 11242,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            0,
+            188,
+            372,
+            344
+        ],
+        "area": 58032,
+        "severity": "HIGH",
+        "cluster": 1,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            0,
+            158,
+            98,
+            318
+        ],
+        "area": 15680,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            831,
+            156,
+            900,
+            195
+        ],
+        "area": 2691,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 24.76,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            978,
+            147,
+            1280,
+            337
+        ],
+        "area": 57380,
+        "severity": "HIGH",
+        "cluster": 4,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            685,
+            144,
+            981,
+            286
+        ],
+        "area": 42032,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            239,
+            116,
+            282,
+            169
+        ],
+        "area": 2279,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 27.12,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            979,
+            103,
+            1135,
+            185
+        ],
+        "area": 12792,
+        "severity": "MEDIUM",
+        "cluster": 7,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            151,
+            89,
+            195,
+            151
+        ],
+        "area": 2728,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 24.91,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            329,
+            82,
+            781,
+            290
+        ],
+        "area": 94016,
+        "severity": "HIGH",
+        "cluster": 9,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            382,
+            55,
+            458,
+            124
+        ],
+        "area": 5244,
+        "severity": "LOW",
+        "cluster": 10,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            1107,
+            0,
+            1278,
+            158
+        ],
+        "area": 27018,
+        "severity": "MEDIUM",
+        "cluster": 11,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            1004,
+            0,
+            1070,
+            102
+        ],
+        "area": 6732,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            696,
+            0,
+            940,
+            212
+        ],
+        "area": 51728,
+        "severity": "HIGH",
+        "cluster": 13,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            388,
+            0,
+            541,
+            171
+        ],
+        "area": 26163,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            141,
+            0,
+            378,
+            224
+        ],
+        "area": 53088,
+        "severity": "HIGH",
+        "cluster": 6,
+        "priority_score": 88.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 13,
+        "bbox": [
+            130,
+            0,
+            314,
+            113
+        ],
+        "area": 20792,
+        "severity": "MEDIUM",
+        "cluster": 14,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            34,
+            448,
+            347,
+            629
+        ],
+        "area": 56653,
+        "severity": "HIGH",
+        "cluster": 0,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            536,
+            372,
+            749,
+            476
+        ],
+        "area": 22152,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            710,
+            354,
+            905,
+            472
+        ],
+        "area": 23010,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            106,
+            214,
+            204,
+            294
+        ],
+        "area": 7840,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            0,
+            154,
+            342,
+            344
+        ],
+        "area": 64980,
+        "severity": "HIGH",
+        "cluster": 3,
+        "priority_score": 88.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            209,
+            107,
+            259,
+            165
+        ],
+        "area": 2900,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 25.6,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            698,
+            98,
+            793,
+            213
+        ],
+        "area": 10925,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            160,
+            92,
+            204,
+            154
+        ],
+        "area": 2728,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 28.91,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            563,
+            79,
+            812,
+            284
+        ],
+        "area": 51045,
+        "severity": "HIGH",
+        "cluster": 7,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            108,
+            77,
+            160,
+            144
+        ],
+        "area": 3484,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 31.94,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            265,
+            73,
+            615,
+            300
+        ],
+        "area": 79450,
+        "severity": "HIGH",
+        "cluster": 8,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            1142,
+            0,
+            1280,
+            153
+        ],
+        "area": 21114,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            762,
+            0,
+            1280,
+            343
+        ],
+        "area": 177674,
+        "severity": "HIGH",
+        "cluster": 10,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            836,
+            0,
+            943,
+            83
+        ],
+        "area": 8881,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            776,
+            0,
+            910,
+            148
+        ],
+        "area": 19832,
+        "severity": "MEDIUM",
+        "cluster": 12,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            377,
+            0,
+            540,
+            155
+        ],
+        "area": 25265,
+        "severity": "MEDIUM",
+        "cluster": 13,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            362,
+            0,
+            448,
+            114
+        ],
+        "area": 9804,
+        "severity": "MEDIUM",
+        "cluster": 14,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            309,
+            0,
+            366,
+            89
+        ],
+        "area": 5073,
+        "severity": "LOW",
+        "cluster": 15,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 14,
+        "bbox": [
+            97,
+            0,
+            304,
+            109
+        ],
+        "area": 22563,
+        "severity": "MEDIUM",
+        "cluster": 16,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            374,
+            463,
+            492,
+            527
+        ],
+        "area": 7552,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            711,
+            405,
+            984,
+            525
+        ],
+        "area": 32760,
+        "severity": "MEDIUM",
+        "cluster": 1,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            239,
+            217,
+            289,
+            283
+        ],
+        "area": 3300,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 27.2,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            712,
+            181,
+            833,
+            258
+        ],
+        "area": 9317,
+        "severity": "MEDIUM",
+        "cluster": 3,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            51,
+            181,
+            271,
+            343
+        ],
+        "area": 35640,
+        "severity": "MEDIUM",
+        "cluster": 4,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            653,
+            134,
+            721,
+            253
+        ],
+        "area": 8092,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            709,
+            111,
+            797,
+            205
+        ],
+        "area": 8272,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            172,
+            97,
+            229,
+            160
+        ],
+        "area": 3591,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 28.36,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            22,
+            88,
+            671,
+            384
+        ],
+        "area": 192104,
+        "severity": "HIGH",
+        "cluster": 8,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            928,
+            81,
+            998,
+            180
+        ],
+        "area": 6930,
+        "severity": "LOW",
+        "cluster": 9,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            116,
+            80,
+            165,
+            148
+        ],
+        "area": 3332,
+        "severity": "LOW",
+        "cluster": 10,
+        "priority_score": 27.33,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            55,
+            63,
+            117,
+            137
+        ],
+        "area": 4588,
+        "severity": "LOW",
+        "cluster": 11,
+        "priority_score": 32.35,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            1066,
+            18,
+            1134,
+            133
+        ],
+        "area": 7820,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            853,
+            5,
+            929,
+            95
+        ],
+        "area": 6840,
+        "severity": "LOW",
+        "cluster": 13,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            1171,
+            0,
+            1280,
+            138
+        ],
+        "area": 15042,
+        "severity": "MEDIUM",
+        "cluster": 14,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            779,
+            0,
+            916,
+            123
+        ],
+        "area": 16851,
+        "severity": "MEDIUM",
+        "cluster": 13,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            373,
+            0,
+            540,
+            176
+        ],
+        "area": 29392,
+        "severity": "MEDIUM",
+        "cluster": 15,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            348,
+            0,
+            429,
+            102
+        ],
+        "area": 8262,
+        "severity": "LOW",
+        "cluster": 16,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            236,
+            0,
+            351,
+            193
+        ],
+        "area": 22195,
+        "severity": "MEDIUM",
+        "cluster": 17,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 15,
+        "bbox": [
+            42,
+            0,
+            281,
+            107
+        ],
+        "area": 25573,
+        "severity": "MEDIUM",
+        "cluster": 18,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            0,
+            211,
+            93,
+            303
+        ],
+        "area": 8556,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            127,
+            84,
+            196,
+            153
+        ],
+        "area": 4761,
+        "severity": "LOW",
+        "cluster": 1,
+        "priority_score": 37.04,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            61,
+            64,
+            129,
+            139
+        ],
+        "area": 5100,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            0,
+            53,
+            284,
+            216
+        ],
+        "area": 46292,
+        "severity": "HIGH",
+        "cluster": 1,
+        "priority_score": 88.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            0,
+            46,
+            62,
+            127
+        ],
+        "area": 5022,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            285,
+            15,
+            336,
+            99
+        ],
+        "area": 4284,
+        "severity": "LOW",
+        "cluster": 4,
+        "priority_score": 31.14,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            1103,
+            0,
+            1203,
+            151
+        ],
+        "area": 15100,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            776,
+            0,
+            1280,
+            356
+        ],
+        "area": 179424,
+        "severity": "HIGH",
+        "cluster": 6,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            762,
+            0,
+            904,
+            134
+        ],
+        "area": 19028,
+        "severity": "MEDIUM",
+        "cluster": 7,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            368,
+            0,
+            537,
+            134
+        ],
+        "area": 22646,
+        "severity": "MEDIUM",
+        "cluster": 8,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 16,
+        "bbox": [
+            0,
+            0,
+            537,
+            361
+        ],
+        "area": 193857,
+        "severity": "HIGH",
+        "cluster": 9,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            76,
+            415,
+            302,
+            515
+        ],
+        "area": 22600,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            263,
+            382,
+            637,
+            534
+        ],
+        "area": 56848,
+        "severity": "HIGH",
+        "cluster": 1,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            1218,
+            273,
+            1280,
+            338
+        ],
+        "area": 4030,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 30.12,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            0,
+            211,
+            47,
+            301
+        ],
+        "area": 4230,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 30.92,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            1155,
+            140,
+            1280,
+            321
+        ],
+        "area": 22625,
+        "severity": "MEDIUM",
+        "cluster": 4,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            1108,
+            98,
+            1155,
+            159
+        ],
+        "area": 2867,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 29.47,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            246,
+            81,
+            311,
+            169
+        ],
+        "area": 5720,
+        "severity": "LOW",
+        "cluster": 6,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            1068,
+            72,
+            1157,
+            214
+        ],
+        "area": 12638,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            74,
+            68,
+            154,
+            145
+        ],
+        "area": 6160,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            0,
+            62,
+            243,
+            183
+        ],
+        "area": 29403,
+        "severity": "MEDIUM",
+        "cluster": 7,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            0,
+            47,
+            75,
+            132
+        ],
+        "area": 6375,
+        "severity": "LOW",
+        "cluster": 8,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            727,
+            24,
+            891,
+            182
+        ],
+        "area": 25912,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            1003,
+            20,
+            1098,
+            177
+        ],
+        "area": 14915,
+        "severity": "MEDIUM",
+        "cluster": 10,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            1154,
+            0,
+            1264,
+            142
+        ],
+        "area": 15620,
+        "severity": "MEDIUM",
+        "cluster": 11,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            265,
+            0,
+            377,
+            76
+        ],
+        "area": 8512,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 17,
+        "bbox": [
+            247,
+            0,
+            311,
+            84
+        ],
+        "area": 5376,
+        "severity": "LOW",
+        "cluster": 12,
+        "priority_score": 38.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 18,
+        "bbox": [
+            324,
+            150,
+            449,
+            218
+        ],
+        "area": 8500,
+        "severity": "LOW",
+        "cluster": 0,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 18,
+        "bbox": [
+            729,
+            124,
+            795,
+            181
+        ],
+        "area": 3762,
+        "severity": "LOW",
+        "cluster": 1,
+        "priority_score": 29.05,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 18,
+        "bbox": [
+            8,
+            51,
+            114,
+            137
+        ],
+        "area": 9116,
+        "severity": "LOW",
+        "cluster": 2,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 18,
+        "bbox": [
+            1087,
+            6,
+            1161,
+            45
+        ],
+        "area": 2886,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 25.54,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 18,
+        "bbox": [
+            1202,
+            0,
+            1280,
+            155
+        ],
+        "area": 12090,
+        "severity": "MEDIUM",
+        "cluster": 4,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 18,
+        "bbox": [
+            769,
+            0,
+            954,
+            131
+        ],
+        "area": 24235,
+        "severity": "MEDIUM",
+        "cluster": 5,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 18,
+        "bbox": [
+            198,
+            0,
+            560,
+            194
+        ],
+        "area": 70228,
+        "severity": "HIGH",
+        "cluster": 6,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 18,
+        "bbox": [
+            0,
+            0,
+            457,
+            370
+        ],
+        "area": 169090,
+        "severity": "HIGH",
+        "cluster": 7,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            405,
+            374,
+            603,
+            459
+        ],
+        "area": 16830,
+        "severity": "MEDIUM",
+        "cluster": 0,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            369,
+            141,
+            459,
+            237
+        ],
+        "area": 8640,
+        "severity": "LOW",
+        "cluster": 1,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            439,
+            132,
+            536,
+            259
+        ],
+        "area": 12319,
+        "severity": "MEDIUM",
+        "cluster": 2,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            731,
+            122,
+            795,
+            186
+        ],
+        "area": 4096,
+        "severity": "LOW",
+        "cluster": 3,
+        "priority_score": 30.38,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            617,
+            111,
+            903,
+            300
+        ],
+        "area": 54054,
+        "severity": "HIGH",
+        "cluster": 4,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            546,
+            109,
+            613,
+            217
+        ],
+        "area": 7236,
+        "severity": "LOW",
+        "cluster": 5,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            401,
+            81,
+            524,
+            182
+        ],
+        "area": 12423,
+        "severity": "MEDIUM",
+        "cluster": 6,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            1211,
+            65,
+            1274,
+            145
+        ],
+        "area": 5040,
+        "severity": "LOW",
+        "cluster": 7,
+        "priority_score": 34.0,
+        "priority_label": "LOW"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            363,
+            3,
+            563,
+            191
+        ],
+        "area": 37600,
+        "severity": "MEDIUM",
+        "cluster": 6,
+        "priority_score": 58.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            801,
+            0,
+            1280,
+            371
+        ],
+        "area": 177709,
+        "severity": "HIGH",
+        "cluster": 8,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            773,
+            0,
+            946,
+            148
+        ],
+        "area": 25604,
+        "severity": "MEDIUM",
+        "cluster": 9,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            153,
+            0,
+            406,
+            215
+        ],
+        "area": 54395,
+        "severity": "HIGH",
+        "cluster": 10,
+        "priority_score": 84.0,
+        "priority_label": "HIGH"
+    },
+    {
+        "frame": 19,
+        "bbox": [
+            0,
+            0,
+            135,
+            142
+        ],
+        "area": 19170,
+        "severity": "MEDIUM",
+        "cluster": 11,
+        "priority_score": 54.0,
+        "priority_label": "MEDIUM"
+    }
+]
